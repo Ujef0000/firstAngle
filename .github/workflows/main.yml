@@ -1,0 +1,24 @@
+name: First angular workflow
+
+on: 
+  push:
+    branches: [ main ]
+
+jobs:
+  build-angular-app:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - uses: actions/checkout@v2.8.0
+      - name: Setup node Js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 26.x
+      - name: install dependencies
+        run: npm install
+      - name: build-Angular-app
+        run: npm run build
+      
+    
+    
+    
